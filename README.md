@@ -131,12 +131,6 @@ The yield prediction models are trained on historical agricultural data and use:
 
 This project is open source and available under the MIT License.
 
-## Support
-
-For support or questions, please contact:
-- Email: info@agritech.com
-- Phone: +91 9876543210
-
 ## Future Enhancements
 
 - Integration with real weather APIs (OpenWeatherMap, AccuWeather)
